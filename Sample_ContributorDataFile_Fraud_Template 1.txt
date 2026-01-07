@@ -1,0 +1,11 @@
+CycleMonth,RecordType,OtherApplicationIdentifier3,TransactionID,ApplicationDate,AccountStatusDate,AccountStatus,PrimaryFraudType,SecondaryFraudType,FraudDetectionMethod,FraudLoss
+20250331,A,P-07virMSbPFV2VLRrwqoE,1755306263927050,2025-02-08T19:38:29.913Z,20220301,P,A,,I,0
+20250331,C,P-14iDHwh9rHJYYTI7gYAC,1755391263927123,2025-02-01T17:00:57.804Z,20220315,F,A,FPD,C,500
+20250331,A,P-27UvssOdaaizXaii3b71,1755396223927465,2025-02-20T03:59:31.895Z,20220220,A,,,,
+20250331,C,P-2PrS7UXYjkQXB0somlir,1755396264927882,2025-01-28T16:22:45.949Z,20220310,F,S,PS,U,1500
+,,,,,,,,,,
+For Sample ,Use Only,For Sample ,Use Only,For Sample ,Use Only,For Sample ,Use Only,For Sample ,Use Only,
+Line #2,New,reports pre-booked 3rd party fraud,detected by LexisNexis Risk Solutions,,,,,,,
+Line #3,Change,reports a previously booked account,closed for 3rd party fraud ,customer never paid,reported by victim,Client incurred financial loss,,,,
+Line #4,New,reports a booked account,,,,,,,,
+Line #5,Change,reports a previously booked account,clsoed for synthetic fraud,fraudster attempted to pay ,with false checks,client incurred $1500 loss,,,,
